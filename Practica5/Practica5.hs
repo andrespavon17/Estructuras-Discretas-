@@ -17,9 +17,16 @@ import Auxiliar
 
 {-
  Función: replica
- Descripción: 
+ Descripción: Toma un entero `x` y un entero `n`, y devuelve una lista con `n` apariciones de `x`.  
  Uso: 
+ replica 2 5
+ [2, 2, 2, 2, 2] 
 -}
+
+replica :: Int -> Int -> [Int]
+replica x n = 
+    if n <= 0 then []
+    else x: replica x (n - 1)
 
 {-
  Función: recuperaElemento
