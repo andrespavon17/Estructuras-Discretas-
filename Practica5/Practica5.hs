@@ -5,9 +5,15 @@ import Auxiliar
 
 {-
  Función: hollerBack
- Descripción: 
+ Descripción: Recibe una cadena en minúsculas y devuelve la misma cadena en mayúsculas 
  Uso: 
+ hollerBack haskell
+ HASKELL 
 -}
+
+hollerBack :: String -> String 
+hollerBack "" = ""
+hollerBack (x:xs) = toUpper x : hollerBack xs
 
 {-
  Función: decimalBinario
@@ -26,7 +32,7 @@ import Auxiliar
 replica :: Int -> Int -> [Int]
 replica x n = 
     if n <= 0 then []
-    else x: replica x (n - 1)
+    else x : replica x (n - 1)
 
 {-
  Función: recuperaElemento
