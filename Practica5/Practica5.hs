@@ -16,10 +16,19 @@ hollerBack "" = ""
 hollerBack (x:xs) = toUpper x : hollerBack xs
 
 {-
- Función: decimalBinario
- Descripción: 
+ Función: decimal_binario
+ Descripción: Recibe un entero en base decimal y devuelve una lista de enteros que representa el enterio en base binaria. 
  Uso: 
+ decimal_binario 10
+ [1, 0, 1, 0] 
 -}
+
+decimal_binario :: Int -> [Int]
+decimal_binario 0 = [0]
+decimal_binario 1 = [1]
+decimal_binario n =
+    if n < 0 then error "No se acepta enteros negativos" 
+    else concatena (decimal_binario (n `div` 2)) [n `mod` 2] 
 
 {-
  Función: replica
