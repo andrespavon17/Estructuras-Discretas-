@@ -3,6 +3,7 @@
 ## **Objetivos:** 
 
 ## **Tiempo requerido para llevar a cabo la práctica:** 
+3 horas, aproximadamente. 
 
 ## **Ejercicio favorito:**
 
