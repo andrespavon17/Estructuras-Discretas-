@@ -8,7 +8,7 @@
 
 ## **Tiempo requerido para llevar a cabo la práctica:** 
 
-7 horas, aproximadamente. 
+10 horas, aproximadamente. 
 
 ## **Ejercicio favorito:**
 

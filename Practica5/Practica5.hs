@@ -45,15 +45,34 @@ replica x n =
 
 {-
  Función: recuperaElemento
- Descripción: 
+ Descripción: Recibe una lista y un entero que representa un índice, y devuelve el elemento que está en el índice señalado (donde la cuenta de los índices comienza en el 0)
  Uso: 
+ recuperaElemento [2, 4, 6] 1
+ 4 
 -}
+
+recuperaElemento :: [a] -> Int -> a
+recuperaElemento [] _ = error "La lista está vacía" 
+recuperaElemento (x:xs) n =
+    if n < 0 then error "La cuenta de los índices comienza en el 0"
+    else if n >= longList (x:xs) then error "El índice dado está fuera del rango"
+        else if n == 0 then x
+            else recuperaElemento xs (n - 1)
 
 {-
  Función: rota
- Descripción: 
+ Descripción: Recibe una lista y un entero `n`, y traslada el primer elemento de la lista al final de esta; repite el proceso `n` veces, retomando la lista resultante a cada paso
  Uso: 
+ rota [1, 2, 3, 4, 5] 2
+ [3, 4, 5, 1, 2]
 -}
+
+rota :: [a] -> Int -> [a]
+rota [] _ = []
+rota (x:xs) 0 = x:xs 
+rota (x:xs) n = 
+    if n < 0 then rota (x:xs) (n + longList (x:xs))
+        else rota (concatena xs [x]) (n - 1)
 
 {-
  Función: extranio 
