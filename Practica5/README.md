@@ -2,17 +2,30 @@
 
 ## **Objetivos:** 
 
-- Implementar funciones que operen de manera recursiva. 
-- Continuar la labor con los datos del tipo lista. 
+- Implementar funciones recursivas que operen sobre los datos del tipo lista. 
 - Familiarizarse con el uso de pruebas unitarias. 
 
 ## **Tiempo requerido para llevar a cabo la práctica:** 
 
-10 horas, aproximadamente. 
+12 horas, aproximadamente. 
 
 ## **Ejercicio favorito:**
 
+A decir verdad, mi ejercicio favorito fue el tercero: la función `replica`. 
+
+Me gustó porque fue simple. 
+
+Desde luego, fue estimulante el reto que trajeron las últimas tres funciones. 
+
+Pero este ejercicio fue mi favorito porque lo logré con facilidad y sentí así alguna seguridad con mi conocimiento. 
+
 ## **Comentarios:**
+
+En esta ocasión, hallé dificultades de todo tipo para llevar a cabo la práctica satisfactoriamente. 
+
+En particular, diseñar los algoritmos para lograr las funciones recursivas `recuperaElemento`, `rota` y `extranio` fue un reto. 
+
+He aprendido que, al definir una función, es necesario considerar todas las entradas posibles, para así manejar adecuadamente los errores y los casos límite. 
 
 ## **¿Qué es la *recursión de cola* (tail recursion)?**
 

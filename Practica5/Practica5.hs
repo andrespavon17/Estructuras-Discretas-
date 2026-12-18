@@ -76,6 +76,15 @@ rota (x:xs) n =
 
 {-
  Función: extranio 
- Descripción: 
+ Descripción: Recibe un entero positivo, y regresa una lista de elementos del mismo tipo aplicando el `algoritmo extranio`
  Uso: 
--}
+ extranio 13
+ [13, 40, 20, 10, 5, 16, 8, 4, 2, 1] 
+-} 
+
+extranio :: Int -> [Int]
+extranio 1 = [1]
+extranio n = 
+    if n <= 0 then error "La función opera solamente con enteros positivos"
+        else if esPar n then n : extranio (divDos n)
+            else n : extranio (sumaEnt (multEnt n 3) 1) 
